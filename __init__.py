@@ -1,0 +1,1 @@
+# GeoSat Kédougou — tests package
